@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yourdomain.com"),
+  metadataBase: new URL("https://ninja-phi-brown.vercel.app"),
   title: {
     default: "Ninja - Free Online Developer Tools",
     template: "%s | Ninja",
