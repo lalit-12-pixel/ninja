@@ -5,7 +5,7 @@ import Footer from "../../components/layout/footer";
 import UuidGenerator from "../../components/tools/uuid-generator/UuidGenerator";
 
 export const metadata: Metadata = {
-  title: "UUID Generator Online - Generate UUID v4 | DevKitHub",
+  title: "UUID Generator Online - Generate UUID v4 | Ninja",
   description:
     "Generate random UUID v4 identifiers online for free. Create multiple UUIDs, copy them, and download them instantly.",
   alternates: {

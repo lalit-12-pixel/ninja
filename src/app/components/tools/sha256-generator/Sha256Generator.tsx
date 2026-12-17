@@ -49,7 +49,7 @@ export default function Sha256Generator() {
   };
 
   const handleSample = () => {
-    setInput("Hello, DevKitHub! Generate my SHA-256 hash.");
+    setInput("Hello, Ninja! Generate my SHA-256 hash.");
     setHash("");
     setStatus("idle");
     setMessage("");

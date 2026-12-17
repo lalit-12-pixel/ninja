@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Navbar from "../components/layout/navbar";
 import Footer from "../components/layout/footer";
 export const metadata: Metadata = {
-  title: "Privacy Policy | DevKitHub",
+  title: "Privacy Policy | Ninja",
   description:
-    "Read the DevKitHub Privacy Policy to understand how information is handled when you use our website and developer tools.",
+    "Read the Ninja Privacy Policy to understand how information is handled when you use our website and developer tools.",
   alternates: { canonical: "/privacy-policy" },
 };
 
@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
                 1. Introduction
               </h2>
               <p>
-                Welcome to DevKitHub. We respect your privacy and aim to be
+                Welcome to Ninja. We respect your privacy and aim to be
                 transparent about how information is handled when you visit
                 and use our website. This Privacy Policy explains our current
                 practices regarding information and data.
@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
                 Our developer tools are designed to process input directly
                 within your browser wherever possible. For these tools, the
                 text or data you enter is processed locally and is not
-                intentionally uploaded to a DevKitHub application server.
+                intentionally uploaded to a Ninja application server.
               </p>
               <p className="mt-3">
                 Avoid entering passwords, private keys, confidential business
@@ -70,7 +70,7 @@ export default function PrivacyPolicyPage() {
                 4. Cookies and Similar Technologies
               </h2>
               <p>
-                DevKitHub may use cookies or similar technologies when
+                Ninja may use cookies or similar technologies when
                 required for website functionality or if third-party services
                 are introduced. Any future analytics or advertising services
                 may use their own cookies or identifiers, subject to their
@@ -120,7 +120,7 @@ export default function PrivacyPolicyPage() {
                 8. Children's Privacy
               </h2>
               <p>
-                DevKitHub is a general-purpose developer tools website and is
+                Ninja is a general-purpose developer tools website and is
                 not intended to knowingly collect personal information from
                 children. If you believe a child has provided personal
                 information to us, please contact us.

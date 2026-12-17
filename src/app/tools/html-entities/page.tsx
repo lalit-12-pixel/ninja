@@ -5,7 +5,7 @@ import Footer from "../../components/layout/footer";
 import HtmlEntityConverter from "../../components/tools/html-entity-converter/HtmlEntityConverter";
 
 export const metadata: Metadata = {
-  title: "HTML Entity Encoder and Decoder Online | DevKitHub",
+  title: "HTML Entity Encoder and Decoder Online | Ninja",
   description:
     "Encode and decode HTML entities online for free. Convert special characters, HTML symbols, and Unicode characters directly in your browser.",
   alternates: {

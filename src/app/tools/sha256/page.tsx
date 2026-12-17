@@ -5,7 +5,7 @@ import Footer from "../../components/layout/footer";
 import Sha256Generator from "../../components/tools/sha256-generator/Sha256Generator";
 
 export const metadata: Metadata = {
-  title: "SHA-256 Hash Generator Online | DevKitHub",
+  title: "SHA-256 Hash Generator Online | Ninja",
   description:
     "Generate SHA-256 hashes online for free. Hash text using the browser's Web Crypto API without uploading data.",
   alternates: {

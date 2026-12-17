@@ -1,0 +1,55 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 320 320"
+  fill="none"
+>
+  <!-- Outer geometric blue frame -->
+  <path
+    d="M160 10 L310 160 L160 310 L174 278 L278 160 L160 42 L42 160 L118 248 L101 270 L10 160 Z"
+    fill="#0860D8"
+  />
+
+  <!-- Inner white separation -->
+  <path
+    d="M160 28 L292 160 L160 292 L172 267 L267 160 L160 53 L53 160 L112 230 L98 249 L28 160 Z"
+    fill="white"
+  />
+
+  <!-- Upper left navy section -->
+  <path
+    d="M160 28 L207 28 L179 158 L79 158 Z"
+    fill="#092C65"
+  />
+
+  <!-- Upper right blue section -->
+  <path
+    d="M175 28 L211 28 L278 158 L213 158 Z"
+    fill="#0758D2"
+  />
+
+  <!-- Top right navy accent -->
+  <path
+    d="M237 28 L292 28 L260 80 L226 43 Z"
+    fill="#092C65"
+  />
+
+  <!-- Middle diagonal navy blade -->
+  <path
+    d="M171 132 L198 191 L92 292 L55 292 Z"
+    fill="#092C65"
+  />
+
+  <!-- Bottom right navy section -->
+  <path
+    d="M213 166 L278 166 L222 270 L184 292 Z"
+    fill="#092C65"
+  />
+
+  <!-- Bottom left blue accent -->
+  <path
+    d="M124 214 L151 292 L112 258 Z"
+    fill="#0758D2"
+  />
+</svg>
+

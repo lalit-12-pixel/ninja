@@ -63,7 +63,7 @@ export default function UuidGenerator() {
     const link = document.createElement("a");
 
     link.href = url;
-    link.download = "devkithub-uuids.txt";
+    link.download = "ninja-uuids.txt";
     link.click();
 
     URL.revokeObjectURL(url);

@@ -22,7 +22,7 @@ const createSampleToken = () => {
 
   const payload = encode({
     sub: "1234567890",
-    name: "DevKitHub User",
+    name: "Ninja User",
     role: "developer",
     iat: 1893456000,
     exp: 1924992000,

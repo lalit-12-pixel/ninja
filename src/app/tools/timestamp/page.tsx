@@ -5,7 +5,7 @@ import Footer from "../../components/layout/footer";
 import UnixTimestampConverter from "../../components/tools/unix-timestamp-converter/UnixTimestampConverter";
 
 export const metadata: Metadata = {
-  title: "Unix Timestamp Converter Online | DevKitHub",
+  title: "Unix Timestamp Converter Online | Ninja",
   description:
     "Convert Unix timestamps to readable dates and dates to Unix timestamps in seconds or milliseconds. Free online timestamp converter.",
   alternates: {

@@ -10,7 +10,7 @@ const samplePattern = String.raw`\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,
 
 const sampleText = [
   "Contact our team:",
-  "support@devkithub.com",
+  "support@ninja.com",
   "hello@example.com",
   "This is not a valid email: hello@",
 ].join("\n");

@@ -5,7 +5,7 @@ import Footer from "../../components/layout/footer";
 import JwtDecoder from "../../components/tools/jwt-decoder/JwtDecoder";
 
 export const metadata: Metadata = {
-  title: "JWT Decoder - Decode JSON Web Tokens | DevKitHub",
+  title: "JWT Decoder - Decode JSON Web Tokens | Ninja",
   description:
     "Decode JWT tokens online. Inspect JWT headers, payloads, claims, and expiration dates with this free browser-based developer tool.",
   alternates: {

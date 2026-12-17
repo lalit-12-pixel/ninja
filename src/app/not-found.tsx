@@ -58,7 +58,7 @@ export default function NotFound() {
               className="inline-flex items-center gap-2 text-sm text-[#94A3B8] transition hover:text-[#A78BFA]"
             >
               <ArrowLeft size={16} />
-              Return to DevKitHub
+              Return to Ninja
             </Link>
           </div>
 

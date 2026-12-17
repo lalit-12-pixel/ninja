@@ -6,13 +6,13 @@ import Navbar from "../components/layout/navbar";
 import Footer from "../components/layout/footer";
 
 export const metadata: Metadata = {
-  title: "Contact Us | DevKitHub",
+  title: "Contact Us | Ninja",
   description:
-    "Contact the DevKitHub team for questions, feedback, suggestions, and support.",
+    "Contact the Ninja team for questions, feedback, suggestions, and support.",
   alternates: { canonical: "/contact" },
 };
 
-const CONTACT_EMAIL = "support@devkithub.com";
+const CONTACT_EMAIL = "support@ninja.com";
 
 export default function ContactPage() {
   return (
@@ -45,7 +45,7 @@ export default function ContactPage() {
 
             <div className="mt-7 text-center">
               <a
-                href={`mailto:${CONTACT_EMAIL}?subject=DevKitHub%20Enquiry`}
+                href={`mailto:${CONTACT_EMAIL}?subject=Ninja%20Enquiry`}
                 className="inline-flex items-center gap-2 rounded-lg bg-[#8B5CF6] px-6 py-3 font-medium text-white transition hover:bg-[#7C3AED]"
               >
                 <MessageSquare size={18} />

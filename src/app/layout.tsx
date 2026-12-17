@@ -11,8 +11,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://yourdomain.com"),
   title: {
-    default: "DevKitHub - Free Online Developer Tools",
-    template: "%s | DevKitHub",
+    default: "Ninja - Free Online Developer Tools",
+    template: "%s | Ninja",
   },
   description:
     "Free online developer tools for JSON formatting, Base64 encoding, JWT decoding, regex testing and more. Simple utilities for developers.",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "online coding tools",
   ],
   openGraph: {
-    title: "DevKitHub - Your Everyday Developer Toolkit",
+    title: "Ninja - Your Everyday Developer Toolkit",
     description:
       "Free and powerful online utilities for developers.",
     type: "website",

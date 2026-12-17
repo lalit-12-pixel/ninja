@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://devkithub-six.vercel.app/";
+const BASE_URL = "https://ninja-six.vercel.app/";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

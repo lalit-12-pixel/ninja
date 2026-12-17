@@ -5,7 +5,7 @@ import Footer from "../components/layout/footer";
 import ToolGrid from "../components/layout/ToolGrid";
 
 export const metadata: Metadata = {
-  title: "All Developer Tools | DevKitHub",
+  title: "All Developer Tools | Ninja",
   description:
     "Explore free online developer tools including JSON Formatter, JSON Validator, Base64 Encoder, JWT Decoder, Regex Tester and more.",
   alternates: {

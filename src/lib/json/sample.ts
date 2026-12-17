@@ -1,6 +1,6 @@
 
 export const sampleJson = `{
-  "project": "DevKitHub",
+  "project": "Ninja",
   "description": "Free online developer tools",
   "version": "1.0.0",
   "active": true,

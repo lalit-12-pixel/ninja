@@ -1,8 +1,8 @@
-# 🚀 DevKitHub – Free Online Developer Tools
+# 🚀 Ninja – Free Online Developer Tools
 
 **Your Everyday Developer Toolkit.**
 
-DevKitHub is a collection of free, fast, and easy-to-use online developer tools designed to simplify everyday development tasks. From JSON formatting and data conversion to encoding, hashing, and debugging, DevKitHub brings essential utilities together in one place.
+Ninja is a collection of free, fast, and easy-to-use online developer tools designed to simplify everyday development tasks. From JSON formatting and data conversion to encoding, hashing, and debugging, Ninja brings essential utilities together in one place.
 
 Our goal is to help developers, students, and technology enthusiasts save time and improve productivity with simple and accessible tools.
 
@@ -49,7 +49,7 @@ Our goal is to help developers, students, and technology enthusiasts save time a
 ## 📂 Project Structure
 
 ```text
-devkithub/
+ninja/
 ├── public/
 ├── src/
 │   ├── app/
@@ -67,18 +67,18 @@ devkithub/
 
 ## ⚙️ Getting Started
 
-Follow these steps to run DevKitHub locally.
+Follow these steps to run Ninja locally.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/lalit-12-pixel/devkithub.git
+git clone https://github.com/lalit-12-pixel/ninja.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd devkithub
+cd ninja
 ```
 
 ### 3. Install Dependencies
@@ -112,7 +112,7 @@ http://localhost:3000
 
 ## 🔐 Privacy
 
-DevKitHub is designed with privacy in mind. Tools that process data locally in the browser do not intentionally send that input to a DevKitHub application server.
+Ninja is designed with privacy in mind. Tools that process data locally in the browser do not intentionally send that input to a Ninja application server.
 
 Please review our [Privacy Policy](https://yourdomain.com/privacy-policy) for more information.
 
@@ -138,10 +138,10 @@ If you have an idea for a new developer tool or want to improve an existing feat
 
 Have questions, suggestions, or feedback?
 
-Visit the Contact Us page on DevKitHub.
+Visit the Contact Us page on Ninja.
 
 ---
 
 **Built with ❤️ for developers, by developers.**
 
-⭐ If you find DevKitHub useful, consider giving this repository a star!
+⭐ If you find Ninja useful, consider giving this repository a star!
