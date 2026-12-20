@@ -17,7 +17,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href="https://github.com"
+            href="https://github.com/lalit-12-pixel/ninja"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"

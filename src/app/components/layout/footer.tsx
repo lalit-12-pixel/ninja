@@ -21,7 +21,7 @@ export default function Footer() {
             </p>
 
             <a
-              href="https://github.com"
+              href="https://github.com/lalit-12-pixel/ninja"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
