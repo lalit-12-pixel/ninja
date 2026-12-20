@@ -26,7 +26,7 @@ const tools = [
     id: "json-validator",
     title: "JSON Validator",
     description: "Validate JSON syntax and identify errors.",
-    href: "/tools/json-validator",
+    href: "/tools/json-formatter",
     icon: CheckCircle,
   },
   {
